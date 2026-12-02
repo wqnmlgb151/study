@@ -64,5 +64,5 @@
   "specialCharacters": "#^[]|*\\<>:?/",
   "specialCharactersReplacement": "-",
   "timeoutInSeconds": 5,
-  "version": "17.3.0"
+  "version": "17.4.1"
 }
